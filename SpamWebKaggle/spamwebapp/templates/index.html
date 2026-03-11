@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Detection</title>
+</head>
+<body>
+
+    <h2>Upload CSV File</h2>
+
+    <form action="/predict_csv" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button type="submit">Check Spam</button>
+    </form>
+
+</body>
+</html>
